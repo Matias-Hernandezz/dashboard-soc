@@ -1,0 +1,35 @@
+{
+  "_comment": "Ventanas en UTC de las pruebas de la tesis (§ 6.3, Tabla 7 y Anexos B y E). El dashboard solo lee este archivo.",
+  "campanas": {
+    "A": {
+      "label": "Campaña A (P1 a P3)",
+      "desde": "2026-09-07T19:55:00Z",
+      "hasta": "2026-09-07T20:10:00Z",
+      "descripcion": "Nmap e intentos SSH con usuarios inexistentes. P1 se detectó en alerts.json, pero no se persistió: la ingesta empezó a las 20:38 UTC (B.0, B.9)."
+    },
+    "B": {
+      "label": "Campaña B (P3 a P5)",
+      "desde": "2026-09-10T18:30:00Z",
+      "hasta": "2026-09-10T20:30:00Z",
+      "descripcion": "Red local, Nmap e Hydra con el pipeline unificado. La base no registra alertas 100100 ni 100110 en la ventana (B.10)."
+    },
+    "P7": {
+      "label": "P7 (YARA)",
+      "desde": "2026-09-11T00:04:00Z",
+      "hasta": "2026-09-11T00:12:00Z",
+      "descripcion": "Archivo con patrón YARA: evento 2351, incidente 76 y acción notify, sin enriquecimiento porque no tiene IP (B.6)."
+    },
+    "P8": {
+      "label": "P8 (traza controlada)",
+      "desde": "2026-11-13T07:20:00Z",
+      "hasta": "2026-11-13T07:40:00Z",
+      "descripcion": "Hydra desde una IP pública controlada: el evento 6469 verifica C1 a C5, con el incidente 877 cerrado a los 119 s (E.8)."
+    },
+    "P8R": {
+      "label": "P8R (cinco repeticiones)",
+      "desde": "2026-11-14T02:10:00Z",
+      "hasta": "2026-11-14T03:17:00Z",
+      "descripcion": "Cinco repeticiones pre-registradas de P8: R1, R2, R4 y R5 verifican C1 a C5; R3 no tiene incidente por una colisión de clave primaria (Tabla 13, E11)."
+    }
+  }
+}

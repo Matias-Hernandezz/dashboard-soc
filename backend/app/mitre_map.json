@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "status": "a validar por el autor",
+    "source": "TesisMD.md § reglas de laboratorio (Sigma/YARA/Wazuh custom)",
+    "updated": "2026-11-12"
+  },
+  "rules": [
+    {
+      "rule_id": 100100,
+      "technique_id": "T1110.001",
+      "technique_name": "Brute Force: Password Guessing",
+      "tactic": "Credential Access"
+    },
+    {
+      "rule_id": 100101,
+      "technique_id": "T1110.001",
+      "technique_name": "Brute Force: Password Guessing",
+      "tactic": "Credential Access"
+    },
+    {
+      "rule_id": 100110,
+      "technique_id": "T1046",
+      "technique_name": "Network Service Discovery",
+      "tactic": "Discovery"
+    },
+    {
+      "rule_id": 100120,
+      "technique_id": "T1078",
+      "technique_name": "Valid Accounts",
+      "tactic": "Persistence"
+    },
+    {
+      "rule_id": 100130,
+      "technique_id": "T1505.003",
+      "technique_name": "Server Software Component: Web Shell",
+      "tactic": "Persistence"
+    }
+  ]
+}

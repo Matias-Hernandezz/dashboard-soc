@@ -1,0 +1,14 @@
+backend/.venv/
+backend/.env
+frontend/node_modules/
+frontend/dist/
+frontend/.pnpm-store/
+frontend/.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.env
+.env.local
+.env*.local
+.vercel/

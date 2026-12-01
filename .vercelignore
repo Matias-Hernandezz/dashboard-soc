@@ -1,0 +1,7 @@
+backend/.venv
+backend/.env
+backend/.pytest_cache
+frontend/node_modules
+frontend/.env
+frontend/.pnpm-store
+.git

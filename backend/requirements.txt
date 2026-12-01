@@ -1,0 +1,12 @@
+# fastapi: framework HTTP y validación de tipos
+fastapi>=0.115.0,<1
+# uvicorn: servidor ASGI para desarrollo local
+uvicorn[standard]>=0.32.0,<1
+# psycopg: driver PostgreSQL 3 (consultas parametrizadas, sin ORM)
+psycopg[binary]>=3.2.0,<4
+# pydantic-settings: configuración desde .env
+pydantic-settings>=2.6.0,<3
+# bcrypt: hash/verify de contraseña en login (AUTH_PASSWORD_HASH)
+bcrypt>=4.1.0,<5
+# itsdangerous: cookie de sesión firmada
+itsdangerous>=2.2.0,<3
